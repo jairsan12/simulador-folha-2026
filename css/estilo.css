@@ -1,0 +1,81 @@
+body {
+    background-color: #E3F2FD;
+    /* Azul claro */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    /* Flexbox para centralizar */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#formFolha {
+    background-color: #FFFFFF;
+    padding: 16px;
+    /* Conforme requisito */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 320px;
+}
+
+h2 {
+    color: #0D47A1;
+    text-align: center;
+}
+
+label {
+    display: block;
+    /* Labels em bloco */
+    margin-top: 16px;
+    font-weight: bold;
+    color: #1976D2;
+}
+
+input {
+    width: 100%;
+    /* Largura total */
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #BBDEFB;
+    border-radius: 8px;
+    /* Bordas arredondadas */
+    box-sizing: border-box;
+}
+
+input:disabled {
+    background-color: #F5F5F5;
+    color: #D32F2F;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btnCalcular {
+    background-color: #1976D2;
+    color: white;
+}
+
+#btnLimpar {
+    background-color: #cfd8dc;
+    color: #37474f;
+}
+
+#areaLiquido {
+    text-align: center;
+    border-top: 2px dashed #BBDEFB;
+    margin-top: 20px;
+}
+
+#salarioLiquido {
+    color: #2E7D32;
+    margin: 10px 0;
+}
